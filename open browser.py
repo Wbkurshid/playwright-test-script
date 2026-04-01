@@ -11,7 +11,7 @@ with sync_playwright() as p:
     page = browser.new_page()
     
     # YouTube link open kar rahe hain
-    page.goto("https://www.youtube.com/watch?v=nglP8Pa4GQw")
+    page.goto("https://dev.deventiatech.com/admin/login")
     
     # Console par message print kar rahe hain
     print("Chrome successfully opened")
