@@ -9,15 +9,7 @@ with sync_playwright() as p:
     
     # Naya tab (page) open kar rahe hain
     page = browser.new_page()
-    
-    # YouTube link open kar rahe hain
-    page.goto("https://dev.deventiatech.com/admin/login")
-    
-    # Console par message print kar rahe hain
-    print("Chrome successfully opened")
-    
-    # Page ka title print kar rahe hain
-    print(page.title())
-    
-    # 30 second wait kar rahe hain (30000 ms = 30 sec)
+    page.goto('https://www.youtube.com/watch?v=nglP8Pa4GQw&list=PLHT5rv7PEE4N74ExDDORNHUWJLef1CF1u&index=1')
+    print('Chrome Successfully Opend')
+    print (page.title())
     page.wait_for_timeout(30000)
